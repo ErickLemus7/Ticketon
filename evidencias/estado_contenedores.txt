@@ -1,0 +1,10 @@
+CONTAINER ID   IMAGE          COMMAND                  CREATED          STATUS                     PORTS     NAMES
+cf67e7d14c2f   nginx:alpine   "/docker-entrypoint.…"   26 minutes ago   Up 26 minutes              80/tcp    service-tickets
+8a25c4c4da1d   nginx:alpine   "/docker-entrypoint.…"   6 weeks ago      Up 28 minutes              80/tcp    service-usuarios
+c283acc87e5b   nginx          "/docker-entrypoint.…"   6 weeks ago      Exited (255) 6 weeks ago   80/tcp    contenedor-destino
+2d734a4cd565   nginx          "/docker-entrypoint.…"   6 weeks ago      Exited (255) 6 weeks ago   80/tcp    servicio
+fb0cc41a5bda   nginx          "/docker-entrypoint.…"   6 weeks ago      Exited (255) 6 weeks ago   80/tcp    cliente-b
+5d30e90b44d3   nginx          "/docker-entrypoint.…"   6 weeks ago      Exited (255) 6 weeks ago   80/tcp    cliente-a
+80b6cdee49e7   nginx          "/docker-entrypoint.…"   2 months ago     Exited (0) 2 months ago              u3-web
+8a7e9a6aebca   hello-world    "/hello"                 2 months ago     Exited (0) 2 months ago              xenodochial_dubinsky
+468e2c34557c   hello-world    "/hello"                 2 months ago     Exited (0) 2 months ago              vibrant_cray

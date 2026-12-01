@@ -1,0 +1,10 @@
+.env
+*.pem
+*.key
+*.log
+*.tmp
+node_modules/
+__pycache__/
+venv/
+.DS_Store
+~$*
